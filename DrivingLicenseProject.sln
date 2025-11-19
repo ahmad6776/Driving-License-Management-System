@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DrivingLicenseProject", "DrivingLicenseProject\DrivingLicenseProject.csproj", "{64F3F4CF-C480-460F-B1CB-2CE3CC2BE2E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DrivingLicenseDataAccessLayer", "..\DrivingLicenseDataAccessLayer\DrivingLicenseDataAccessLayer\DrivingLicenseDataAccessLayer.csproj", "{EBC148EC-5C3C-4FCC-8DD8-D6E45751A386}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DrivingLicenseBusinessLayer", "..\DrivingLicenseDataAccessLayer\DrivingLicenseBusinessLayer\DrivingLicenseBusinessLayer.csproj", "{E1357633-C480-4648-98E6-BDA26F96ACCE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64F3F4CF-C480-460F-B1CB-2CE3CC2BE2E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64F3F4CF-C480-460F-B1CB-2CE3CC2BE2E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64F3F4CF-C480-460F-B1CB-2CE3CC2BE2E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64F3F4CF-C480-460F-B1CB-2CE3CC2BE2E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBC148EC-5C3C-4FCC-8DD8-D6E45751A386}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBC148EC-5C3C-4FCC-8DD8-D6E45751A386}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBC148EC-5C3C-4FCC-8DD8-D6E45751A386}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBC148EC-5C3C-4FCC-8DD8-D6E45751A386}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1357633-C480-4648-98E6-BDA26F96ACCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1357633-C480-4648-98E6-BDA26F96ACCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1357633-C480-4648-98E6-BDA26F96ACCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1357633-C480-4648-98E6-BDA26F96ACCE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {32129780-EAEC-4787-B487-C72A11262C87}
+	EndGlobalSection
+EndGlobal
